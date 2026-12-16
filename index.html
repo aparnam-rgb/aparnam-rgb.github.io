@@ -95,7 +95,7 @@ article .btn{margin-top:22px}
 #outs span.off{opacity:.25;transform:scale(.92)}
 #outs b{color:var(--red);margin-left:6px}
 .v label{font-weight:600}.v input[type=range]{width:100%;height:44px;accent-color:var(--ink);cursor:pointer}
-#psites,#pdash{display:grid;gap:18px}#psites[hidden],#pdash[hidden]{display:none}#pdash img{width:min(100%,300px);border-radius:16px}#pdash p{margin:0}
+#psites,#pdash{display:grid;gap:18px}#psites[hidden],#pdash[hidden]{display:none}#pdash img{width:min(100%,460px);border-radius:16px;background:#fff;padding:10px 14px}#pdash p{margin:0}
 #llist{list-style:none;margin:0;padding:0;min-height:300px}#llist li{margin:0;border-bottom:2px solid var(--ink)}#llist a{display:block;padding:13px 0;font-weight:600;text-decoration:none}#llist a:hover{text-decoration:underline}
 #wt{min-height:4.8em}
 #cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
@@ -205,7 +205,7 @@ footer{background:var(--red);color:#fff;padding:0 max(5vw,20px) 32px;font-size:1
 <div><h3>163 published placements across 54 sites</h3>
 <p>I run an expert-commentary program through Featured, Mentionwatch and direct pitches. I review hundreds of journalist requests a day and answer only where we have real expertise.</p>
 <ul><li>104 of the 163 are on sites with a domain rating (DR) of 30 or more.</li><li>Every link is tracked in one sheet with its DR, anchor text, link type and date.</li><li>Answers use real advice and verified data, with no invented stories.</li></ul></div>
-<div class="v pink"><div class="seg" id="prseg" role="group" aria-label="Choose a view"><button data-p="sites" aria-pressed="true">Sites</button><button data-p="dash" aria-pressed="false">Connectively dashboard</button></div><div id="pdash" hidden><img src="img/connectively-counts.png" alt="Connectively dashboard: 1,050 answers pitched, 25 in review, 7 selected, 138 published"><p>138 of 1,050 pitched answers were published on this one platform, as of 16 December 2026.</p></div><div id="psites"><label for="dr">Show sites with a DR of <b id="drv">30</b> or more</label><input id="dr" type="range" min="30" max="99" value="30"><div id="outs"></div><p id="drc" style="margin:0" role="status"></p></div></div>
+<div class="v pink"><div class="seg" id="prseg" role="group" aria-label="Choose a view"><button data-p="dash" aria-pressed="true">Connectively analytics</button><button data-p="sites" aria-pressed="false">Sites</button></div><div id="pdash"><img src="img/connectively-value.png" alt="Connectively analytics, all time: 138 placements and $35.1k link value"><img src="img/connectively-reach.png" alt="Connectively analytics, all time: 39 referring domains and 1,050 total answers"><p>Connectively puts the value of these links at $35.1K. That is the platform's estimate, as of 16 December 2026.</p></div><div id="psites" hidden><label for="dr">Show sites with a DR of <b id="drv">30</b> or more</label><input id="dr" type="range" min="30" max="99" value="30"><div id="outs"></div><p id="drc" style="margin:0" role="status"></p></div></div>
 </article>
 
 <article id="ai" class="l" data-k="seo">
