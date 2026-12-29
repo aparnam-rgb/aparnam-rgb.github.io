@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>OCT LinkedIn concept</title>
+<meta name="claude:search" content="A concept preview of a full LinkedIn company page for a creative agency: banner, tagline, About section, six sample posts and a YouTube channel idea in lime, near-black and cream. Readers browse the feed, open captions, swipe a checklist and copy the About text. Also known as a social media mockup or LinkedIn page makeover.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--ink:#0a0c07;--panel:#1b2011;--lime:#c8f542;--cream:#f2f4ea;--mute:#5e5e5a;--line:#dedcd6;--blue:#0a66c2}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:#f4f2ee;color:#1d1d1b;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}a{color:inherit}
+.wrap{max-width:1160px;margin:auto;padding:0 16px}
+.note{padding:14px 0;font-size:14px;color:var(--mute)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:16px}
+.pad{padding:22px 24px}.card h2{font-size:21px;line-height:1.25;margin-bottom:10px}
+.d,.d h3,.d b{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em}
+.d h3{line-height:1.03;font-weight:700}
+.art,.cover,.th{container-type:inline-size;position:relative;overflow:hidden}
+.dark{background:var(--ink);color:var(--cream)}.lime{background:var(--lime);color:var(--ink)}.cream{background:var(--cream);color:var(--ink)}
+.cover{aspect-ratio:1128/220}
+.cover h3{position:absolute;left:4cqw;top:3.4cqw;font-size:4.3cqw}
+.cover p{position:absolute;left:21cqw;bottom:2.2cqw;font-size:1.55cqw;color:var(--lime);font-weight:500}
+.cover svg{position:absolute;right:0;top:0;height:100%;width:auto}
+.logo{display:grid;place-items:center;background:var(--lime);color:var(--ink);font:700 74px/1 "Space Grotesk",sans-serif;width:124px;height:124px;border:4px solid #fff;margin:-66px 0 14px 24px;position:relative}
+.id{padding:0 24px 18px}.id h1{font-size:26px;line-height:1.2}.id .tag{font-size:17px;margin:4px 0 6px;max-width:62ch}.id small,.sm{font-size:14px;color:var(--mute)}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.act span{border-radius:24px;padding:7px 18px;font-weight:600;font-size:15px;border:1.5px solid var(--blue);color:var(--blue)}.act span:first-child{background:var(--blue);color:#fff}
+.tabs{display:flex;overflow-x:auto;border-top:1px solid var(--line);padding:0 12px}.tabs a{flex:none;padding:12px;min-height:46px;text-decoration:none;font-weight:600;font-size:15px;color:var(--mute)}.tabs a:first-child{color:#01754f;box-shadow:inset 0 -3px #01754f}
+.about{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:36px}.about p{white-space:pre-line;max-width:66ch}
+dt{font-weight:600;font-size:14px}dd{font-size:15px;color:var(--mute);margin-bottom:10px}
+button{min-height:44px;min-width:44px;border:0;border-radius:24px;background:var(--ink);color:var(--lime);font:600 14px Inter,sans-serif;padding:0 18px;cursor:pointer}
+button.more{background:none;color:var(--mute);padding:0;text-align:left;border-radius:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.post{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.top{display:flex;gap:10px;align-items:center;padding:14px 16px 8px;font-size:15px;line-height:1.25}.top i{display:grid;place-items:center;width:46px;height:46px;flex:none;background:var(--lime);color:var(--ink);font:700 28px/1 "Space Grotesk",sans-serif}.top small{display:block;font-size:13px;color:var(--mute)}
+.cap{margin:0 16px;white-space:pre-line;font-size:15px;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.cap.open{display:block}
+.post .more{margin:0 16px}.art{aspect-ratio:4/5;margin-top:auto}
+.in{position:absolute;inset:0;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between}
+.in h3{font-size:12.2cqw}.in p{font-size:4.7cqw;line-height:1.3;font-weight:500}
+.in svg{width:100%;display:block}
+.bar{display:flex;justify-content:space-around;padding:12px 8px;font-size:14px;font-weight:600;color:var(--mute);border-top:1px solid var(--line)}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:auto}.car .art{flex:0 0 100%;scroll-snap-align:start}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-size:14px}.nav button{padding:0 14px}
+.six{display:grid;grid-template-columns:repeat(3,1fr);gap:4cqw}.six span{aspect-ratio:1;border-radius:50%;background:var(--lime);position:relative;overflow:hidden}.six span::before,.six span::after{content:"";position:absolute;border-radius:50%;background:var(--ink);aspect-ratio:1}.six span::before{width:36%;left:32%;top:19%}.six span::after{width:78%;left:11%;top:62%}
+.chat{display:grid;gap:3cqw;font-size:4.9cqw;line-height:1.25;font-weight:500}.chat span{background:var(--ink);color:var(--cream);border-radius:4cqw 4cqw 4cqw 1cqw;padding:3.4cqw 4.2cqw;justify-self:start;max-width:88%}.chat small{font-size:4cqw}
+.bars{display:flex;align-items:flex-end;gap:3cqw;height:51cqw}.bars div{flex:1;background:var(--ink);color:var(--lime);border-radius:2cqw 2cqw 0 0;padding:2.6cqw;font-size:4.6cqw;font-weight:700;line-height:1.1}
+.tags{display:flex;gap:3cqw;margin-top:2.4cqw}.tags span{flex:1;font-size:3.8cqw;line-height:1.2;font-weight:500}
+.slip{background:var(--cream);color:var(--ink);border-radius:2cqw;padding:5cqw;font-size:4.7cqw;font-weight:500;transform:rotate(-2deg)}.slip div{display:flex;justify-content:space-between;gap:3cqw;padding:2.5cqw 0;border-bottom:.4cqw solid #c6cbb5}.slip div:last-child{border:0;font-weight:700}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}.th{aspect-ratio:16/9;border-radius:10px;padding:20px}.th h3{font-size:10.6cqw;max-width:72%}.th u{position:absolute;right:6cqw;bottom:6cqw;width:17cqw;height:17cqw;border-radius:50%;background:currentColor}.th u::after{content:"";position:absolute;left:39%;top:29%;border-left:6.4cqw solid var(--c);border-block:3.7cqw solid transparent}
+.vids strong{display:block;font-size:16px;line-height:1.35;margin:10px 0 3px}
+.alt{margin-top:4px}.slots{position:absolute;left:4cqw;right:4cqw;bottom:2.6cqw;display:flex;gap:1.4cqw}.slots span{flex:1;border:.15cqw dashed var(--ink);border-radius:.7cqw;text-align:center;padding:1.6cqw .4cqw;font:500 1.45cqw/1.2 Inter,sans-serif}
+.why{background:var(--ink);color:var(--cream);padding:clamp(36px,5vw,64px) 0;margin-top:32px}.why h2{font:700 clamp(30px,4vw,44px)/1.08 "Space Grotesk",sans-serif;letter-spacing:-.02em;margin-bottom:12px;max-width:20em}.why>div>p{max-width:68ch;color:#cfd4c0}
+.q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;margin-top:26px}.q div{border-top:1px solid #3a4127;padding:16px 0}.q strong{display:block;font-size:18px;color:var(--lime);line-height:1.3;margin-bottom:4px}.why a{color:var(--lime)}
+@media(max-width:920px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.feed,.vids,.about,.q{grid-template-columns:minmax(0,1fr)}.about{gap:18px}.logo{width:88px;height:88px;font-size:52px;margin:-40px 0 12px 16px}.id{padding:0 16px 16px}.pad{padding:18px 16px}.cover.main{aspect-ratio:1128/330}.cover.main h3{font-size:6cqw}.cover.main p{display:none}.cover.main svg{right:-21cqw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<main class="wrap">
+<p class="note">A concept by Aparna for OCT Technologies. This is a sample, not OCT's live LinkedIn page.</p>
+<section class="card" id="home">
+<div class="cover main dark d"><h3>Talk to the people<br>who build it.</h3><p>Design, web, apps and AI. Delhi NCR.</p>
+<svg viewBox="0 0 560 220" aria-hidden="true"><circle cx="400" cy="150" r="170" fill="#c8f542"/><circle cx="400" cy="150" r="96" fill="#0a0c07"/>
+<rect x="116" y="46" width="272" height="190" rx="12" fill="#f2f4ea"/><path d="M116 58a12 12 0 0 1 12-12h248a12 12 0 0 1 12 12v14H116z" fill="#1b2011"/><circle cx="132" cy="59" r="4" fill="#c8f542"/><circle cx="146" cy="59" r="4" fill="#f2f4ea"/><rect x="136" y="92" width="130" height="16" rx="3" fill="#0a0c07"/><rect x="136" y="116" width="96" height="16" rx="3" fill="#0a0c07"/><rect x="136" y="148" width="112" height="6" rx="3" fill="#a4aa92"/><rect x="136" y="160" width="86" height="6" rx="3" fill="#a4aa92"/><rect x="136" y="182" width="72" height="24" rx="12" fill="#c8f542"/><rect x="284" y="92" width="84" height="114" rx="8" fill="#c8f542"/><circle cx="326" cy="149" r="26" fill="none" stroke="#0a0c07" stroke-width="13"/>
+<rect x="428" y="26" width="100" height="204" rx="17" fill="#0a0c07" stroke="#f2f4ea" stroke-width="4"/><rect x="442" y="50" width="72" height="42" rx="7" fill="#c8f542"/><rect x="442" y="102" width="72" height="22" rx="6" fill="#39401f"/><rect x="442" y="132" width="72" height="22" rx="6" fill="#39401f"/><rect x="442" y="162" width="72" height="22" rx="6" fill="#39401f"/></svg></div>
+<div class="logo" aria-hidden="true">O</div>
+<div class="id"><h1>OCT Technologies</h1><p class="tag" id="tagline">We design and build websites, apps and AI products. You talk to the people doing the work.</p><small>Technology, Information and Internet · Delhi NCR, India · 59 followers · 2-10 employees</small>
+<div class="act" aria-hidden="true"><span>+ Follow</span><span>Visit website</span><span>Message</span></div></div>
+<nav class="tabs" aria-label="Page sections"><a href="#home">Home</a><a href="#about">About</a><a href="#posts">Posts</a><a href="#videos">Videos</a><a href="#banner">Banner option</a></nav></section>
+
+<section class="card pad" id="about"><h2>About</h2><div class="about"><div><p id="abouttext">Hiring an agency can feel like a gamble. You meet senior people on the sales call, then someone else does the work.
+
+We set OCT up differently. We're six senior people in Delhi NCR, and the person you talk to is the person designing or building your product.
+
+We work with startups launching their first version, and with established companies replacing software that has stopped keeping up.
+
+What working with us looks like:
+• A discovery phase first, so the quote is based on your real scope
+• A live demo every week, so you always see where things stand
+• Changes priced in writing before we start on them
+
+We do UI/UX design, websites, mobile apps, custom software, cloud, AI and digital marketing.
+
+Have something you want built? Write to info@octtechnologies.com and tell us where you're stuck.</p>
+<div class="act"><button id="copy">Copy this About text</button><span class="sm" id="done" role="status" style="border:0;background:none;color:var(--mute);padding-left:4px"></span></div></div>
+<dl><dt>Website</dt><dd>octtechnologies.com</dd><dt>Industry</dt><dd>Technology, Information and Internet</dd><dt>Company size</dt><dd>2-10 employees</dd><dt>Headquarters</dt><dd>Delhi NCR, India</dd><dt>Founded</dt><dd>2023</dd><dt>Specialties</dt><dd>UI/UX design, web development, mobile apps, MVP development, custom software, AI development, digital marketing</dd></dl></div></section>
+
+<section class="feed" id="posts" aria-label="Six sample posts"></section>
+
+<section class="card pad" id="videos"><h2>Next step: a YouTube channel</h2><p style="max-width:72ch">Buyers want to see how you work before they call. Record three short videos on a phone and a shared screen, then cut each one into clips for LinkedIn and Instagram.</p><div class="vids">
+<div><div class="th d lime" style="--c:#c8f542"><h3>We read a website quote</h3><u></u></div><strong>We read a website quote line by line</strong><span class="sm">For buyers comparing prices</span></div>
+<div><div class="th d dark" style="--c:#0a0c07"><h3>Inside a weekly demo</h3><u></u></div><strong>What happens in a weekly demo call</strong><span class="sm">For buyers worried about silence after signing</span></div>
+<div><div class="th d cream" style="--c:#f2f4ea"><h3>Before you hire us</h3><u></u></div><strong>5 questions to ask us before you hire us</strong><span class="sm">For buyers choosing between agencies</span></div></div></section>
+
+<section class="card pad" id="banner"><h2>A second banner, for your client logos</h2><p style="max-width:72ch">Pick five clients who are happy to be named and drop their logos in. Link each one to its case study on your website.</p><div class="alt cover lime d" style="margin-top:16px;border-radius:8px"><h3 style="font-size:4cqw">Built with teams like these.</h3><div class="slots"><span>Client logo</span><span>Client logo</span><span>Client logo</span><span>Client logo</span><span>Client logo</span></div></div></section>
+</main>
+<section class="why"><div class="wrap"><h2>Every post answers something a buyer is already asking</h2><p>Your FAQ says about half your clients are funded startups and half are established companies modernising. Both are about to trust a team they've never met. These are the questions I'd answer first.</p><div class="q" id="q"></div>
+<p style="font-size:14px;margin-top:24px">Questions come from OCT's own FAQ and buyer guides, and from articles about hiring agencies. Prices and timelines are from OCT's published blog posts. Price bars show the order of the tiers and are not to scale.</p>
+<p style="margin-top:20px">Made by Aparna. More of my work: <a href="https://aparnam-rgb.github.io/">aparnam-rgb.github.io</a></p></div></section>
+<script>{
+const $=i=>document.getElementById(i);
+const keys=`<svg viewBox="0 0 300 190" role="img" aria-label="A key ring with four keys: code, hosting, domain and app store"><circle cx="150" cy="38" r="30" fill="none" stroke="#c8f542" stroke-width="8"/>${[['Code',-54],['Hosting',-19],['Domain',19],['App store',54]].map(([t,a])=>`<g transform="rotate(${-a} 150 38) translate(150 68)"><circle cy="14" r="15" fill="#f2f4ea"/><circle cy="10" r="5" fill="#0a0c07"/><path d="M-5 26h10v78l-5 7-5-7z" fill="#f2f4ea"/><path d="M5 78h9v8H5zM5 92h7v7H5z" fill="#f2f4ea"/></g>`).join('')}</svg><div class="tags" style="justify-content:space-between;text-align:center"><span>Code</span><span>Hosting</span><span>Domain</span><span>App store</span></div>`;
+const P=[
+['Who will own my code?','dark',`<h3>Who's holding your keys?</h3><div>${keys}</div>`,`Before you hire any agency, ask who holds the keys.
+
+Your code should sit in your repository. Your hosting, domain and app store accounts should be in your name.
+
+If the agency owns those, leaving gets hard. You might only find that out on the day you want to leave.
+
+Get it in writing before work starts. That goes for us too.
+
+Do you know whose name your domain is in right now?`],
+['Who will actually do the work?','lime',`<h3>Six people. Zero account managers.</h3><div class="six" style="--lime:#0a0c07;--ink:#c8f542" role="img" aria-label="Six simple figures"><span></span><span></span><span></span><span></span><span></span><span></span></div>`,`We have six people and zero account managers.
+
+So when you ask a design question, a designer answers it. When something is running late, you hear it from the person building it.
+
+It keeps us small. We like it that way.
+
+Who did you end up talking to at your last agency?`],
+['Why do app projects run late?','cream',`<h3>Your app isn't late. It's waiting for a yes.</h3><div class="chat"><span>Home screen is ready. Good to go?</span><small>Monday</small><span style="background:var(--lime);color:var(--ink)">Just checking on this one.</span><small>The Monday after</small></div>`,`A lot of app delays have nothing to do with code.
+
+The design is ready on Monday. The feedback comes a week later. Do that four times and you've lost a month.
+
+What helps:
+• One person on your side who can say yes
+• An agreed time to reply, like two working days
+• A demo every week, so nothing piles up
+
+Who has the final yes on your project?`],
+['How do I choose an agency?','car','',`Every agency sounds good on the first call. We do too.
+
+So here are five questions to ask before you sign. Ask us the same ones.
+
+The fourth one tells you the most.`],
+['What will it cost me?','lime',`<h3>What your website budget buys</h3><div><div class="bars"><div style="height:24%">₹15K+</div><div style="height:45%">₹1L+</div><div style="height:70%">₹5L+</div><div style="height:100%">₹12L+</div></div><div class="tags"><span>Ready template</span><span>Custom look</span><span>Own design system</span><span>Full software</span></div></div>`,`"How much does a website cost?"
+
+In India, anywhere from ₹15,000 to ₹30 lakh. Here's what you get at each step:
+
+₹15K to 1 lakh: a template, set up properly
+₹1 to 5 lakh: custom design on WordPress, Shopify or Webflow
+₹5 to 12 lakh: your own design language, motion and CMS
+₹12 lakh and up: logins, payments, dashboards. That's software.
+
+Which one were you quoted for?`],
+['Will the price change halfway?','dark',`<h3>“Just one small change.”</h3><div class="slip"><div><span>What's changing</span><span>Add login</span></div><div><span>Extra cost</span><span>Written down</span></div><div><span>Extra time</span><span>Written down</span></div><div><span>Work starts</span><span>After you say yes</span></div></div>`,`"Can we just add one small thing?"
+
+Yes. Ideas change once you see the real product. That's normal.
+
+The trouble starts when the work gets done first and the price comes up later.
+
+So write it down first: what's changing, what it costs, and how many days it adds. Then you decide.
+
+What's the smallest change that ever blew up your budget?`]];
+const S=['5 questions to ask before you hire an agency','Who exactly will work on my project?','Can I speak to a client whose project went wrong?','Whose name are the accounts in?','What would you talk me out of?','What happens after launch?'];
+const sl=S.map((t,i)=>`<div class="art d ${i?(i%2?'cream':'lime'):'dark'}"><div class="in"><h3>${t}</h3><p>${i?i+' of 5':'Swipe, then ask us too'}</p></div></div>`).join('');
+$('posts').innerHTML=P.map(([q,c,a,t],i)=>`<article class="post"><div class="top"><i aria-hidden="true">O</i><div><strong>OCT Technologies</strong><small>Sample post</small></div></div><p class="cap" id="c${i}">${t}</p><button class="more" data-i="${i}" aria-expanded="false" aria-controls="c${i}">…more</button>${c==='car'?`<div class="car" id="car" tabindex="0" aria-label="Checklist slides">${sl}</div><div class="nav"><button id="prev">Back</button><span id="num" aria-live="polite">1 of ${S.length}</span><button id="next">Next</button></div>`:`<div class="art d ${c}"><div class="in">${a}</div></div>`}<div class="bar" aria-hidden="true"><span>Like</span><span>Comment</span><span>Repost</span><span>Send</span></div></article>`).join('');
+const A=['Keep the code, hosting and domain in your own name.','Meet the six people who do it.','Slow approvals, more often than slow code.','Five questions to ask, including to OCT.','Four price levels and what each one gets you.','Only after the change is written down and you agree.'];
+$('q').innerHTML=P.map((p,i)=>`<div><strong>${p[0]}</strong>${A[i]}</div>`).join('');
+document.querySelectorAll('.more').forEach(b=>b.onclick=()=>{const o=$('c'+b.dataset.i).classList.toggle('open');b.textContent=o?'Show less':'…more';b.setAttribute('aria-expanded',o)});
+const car=$('car'),at=()=>Math.round(car.scrollLeft/car.clientWidth),go=d=>car.scrollTo({left:Math.max(0,Math.min(S.length-1,at()+d))*car.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+car.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}};
+car.onscroll=()=>$('num').textContent=`${at()+1} of ${S.length}`;
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('abouttext').textContent);$('done').textContent='Copied'}catch{$('done').textContent='Select the text above to copy it'}};
+}</script></body></html>
